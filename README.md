@@ -1,6 +1,6 @@
 # Process Automation Mini (.NET 10 + React)
 
-![CI](https://github.com/USER/process-automation-mini/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/erdemertop55/process-automation/actions/workflows/ci.yml/badge.svg)
 ![.NET](https://img.shields.io/badge/.NET-10-512BD4)
 ![React](https://img.shields.io/badge/React-18-61DAFB)
 ![License](https://img.shields.io/badge/license-MIT-green)
